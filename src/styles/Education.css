@@ -18,6 +18,8 @@
     padding: 24px 16px;
     text-align: center;
     flex: 0 1 400px;
+    display: flex;
+    flex-direction: column;
     box-shadow: 0 8px 18px rgba(0, 0, 0, 0.06);
     transition: transform 0.3s ease-in-out;
   }
@@ -45,11 +47,11 @@
     font-size: 16px;
     color: #5C5470;
     margin: 0;
-    height: 50px;
   }
   
   .edu-meta {
-    margin-top: 10px;
+    margin-top: auto;
+    padding-top: 10px;
     display: flex;
     flex-direction: column;
     gap: 4px;

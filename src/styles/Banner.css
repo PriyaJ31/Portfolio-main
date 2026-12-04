@@ -17,7 +17,7 @@
   }
   
   .banner h1 {
-    font-size: 65px;
+    font-size: clamp(28px, 10vw, 65px);
     font-weight: 700;
     letter-spacing: 0.8px;
     line-height: 1.2;
@@ -76,31 +76,33 @@
     margin: 0px 25px;
   }
   
-  .typing-name {
+  /* Smaller name while the text shares the row with the image */
+  @media (min-width: 768px) and (max-width: 1199px) {
+    .banner h1 {
+      font-size: clamp(40px, 5.4vw, 60px);
+    }
+  }
+
+  .banner-img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  .typing-cursor {
     display: inline-block;
-    overflow: hidden;
-    white-space: nowrap;
+    height: 1em;
+    margin-right: -2px;
     border-right: 2px solid #666;
-    font-weight: 700;
-    font-size: 65px;
-    letter-spacing: 0.8px;
-    animation: typingName 2.5s steps(30, end) 1s 1 normal both, blinkName 0.75s step-end infinite;
-    color: #4A4A4A;
+    vertical-align: -0.12em;
+    animation: blinkName 0.75s step-end infinite;
   }
-  
-  @keyframes typingName {
-    from {
-      width: 0;
-    }
-    to {
-      width: 83%;
-    }
+
+  .typing-rest {
+    visibility: hidden;
   }
-  
+
   @keyframes blinkName {
     50% {
       border-color: transparent;
     }
   }
-  
-  

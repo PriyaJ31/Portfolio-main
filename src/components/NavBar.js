@@ -13,9 +13,18 @@ export const NavBar = () => {
   const [scrolled, setScrolled] = useState(false);
 
   useEffect(() => {
+    const sectionIds = ['home', 'skills', 'projects', 'education', 'connect'];
     const onScroll = () => {
       setScrolled(window.scrollY > 50);
+
+      // The active section is the last one whose top has passed 40% of the screen
+      const current = sectionIds.filter((id) => {
+        const section = document.getElementById(id);
+        return section && section.getBoundingClientRect().top <= window.innerHeight * 0.4;
+      }).pop();
+      setActiveLink(current || 'home');
     };
+    onScroll();
     window.addEventListener("scroll", onScroll);
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
@@ -26,7 +35,7 @@ export const NavBar = () => {
 
   return (
     <Router>
-      <Navbar expand="md" className={`custom-navbar ${scrolled ? "scrolled" : ""}`}>
+      <Navbar expand="lg" className={`custom-navbar ${scrolled ? "scrolled" : ""}`}>
         <Container>
           <Navbar.Brand href="/">
             <img src={home} alt="Home" style={{ width: "45px", height: "45px" }} />

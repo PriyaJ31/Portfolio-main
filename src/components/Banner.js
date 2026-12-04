@@ -9,6 +9,28 @@ import headerImg from "../assets/img/header-img.svg";
 import { aboutText } from "../assets/texts/About";
 import 'animate.css';
 
+const greeting = "Hi! I'm Priyanka!";
+
+// Types the text out one letter at a time. The letters not yet typed are kept
+// hidden in place, so the layout doesn't shift while typing.
+const TypedText = ({ text }) => {
+  const [length, setLength] = useState(0);
+
+  useEffect(() => {
+    if (length >= text.length) return;
+    const timer = setTimeout(() => setLength(length + 1), length === 0 ? 1000 : 100);
+    return () => clearTimeout(timer);
+  }, [length, text]);
+
+  return (
+    <span aria-hidden="true">
+      {text.slice(0, length)}
+      <span className="typing-cursor" />
+      <span className="typing-rest">{text.slice(length)}</span>
+    </span>
+  );
+};
+
 export const Banner = () => {
   return (
     <section className="banner" id="home">
@@ -19,7 +41,7 @@ export const Banner = () => {
               {({ isVisible }) =>
               <div className={isVisible ? "animate__animated animate__fadeIn" : ""}>
                 <span className="tagline">Welcome to my Portfolio</span>
-                <h1> <span className="typing-name">Hi! I'm Priyanka!</span> </h1>
+                <h1 aria-label={greeting}><TypedText text={greeting} /></h1>
                   <p>{aboutText}</p>
 
               </div>}
@@ -29,7 +51,7 @@ export const Banner = () => {
             <TrackVisibility>
               {({ isVisible }) =>
                 <div className={isVisible ? "animate__animated animate__zoomIn" : ""}>
-                  <img src={codergirl} alt="Header Img"/>
+                  <img className="banner-img" src={codergirl} alt="Header Img"/>
                 </div>}
             </TrackVisibility>
           </Col>
