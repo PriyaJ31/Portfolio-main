@@ -4,8 +4,13 @@
   --dot: 42px;
   --gutter: 22px;
   list-style: none;
-  margin: 28px 0 0;
+  margin: 0;
   padding: 0;
+}
+
+.timeline-wrap {
+  position: relative;
+  margin-top: 28px;
 }
 
 .timeline-item {
@@ -170,4 +175,46 @@
     font-size: 13px;
     padding: 6px 14px;
   }
+}
+
+/* G. Glowing line that follows the scroll */
+.timeline-glow {
+  position: absolute;
+  left: 4.5px;
+  width: 3px;
+  border-radius: 3px;
+  background: linear-gradient(#f58aa8, #bd93ea);
+  box-shadow: 0 0 7px 1px rgba(255, 143, 177, 0.5);
+  z-index: 1;
+  pointer-events: none;
+  transition: height 0.15s linear;
+}
+
+/* The spark at the tip */
+.timeline-glow::after {
+  content: "";
+  position: absolute;
+  left: -3.5px;
+  bottom: -5px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 0 7px 3px rgba(255, 210, 127, 0.7), 0 0 12px 5px rgba(255, 143, 177, 0.35);
+  opacity: 0;
+}
+
+.timeline-glow.moving::after {
+  opacity: 1;
+}
+
+.timeline-item::after {
+  z-index: 2;
+  transition: box-shadow 0.3s ease, background 0.3s ease;
+}
+
+.timeline-item.lit::after {
+  background: #ffb3c8;
+  border-color: #fff;
+  box-shadow: 0 0 0 2px palevioletred, 0 0 8px 4px rgba(255, 143, 177, 0.45);
 }

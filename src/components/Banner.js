@@ -1,11 +1,12 @@
 import { useState, useEffect } from "react";
 import { Container, Row, Col } from "react-bootstrap";
-import { ArrowRightCircle } from 'react-bootstrap-icons';
 import TrackVisibility from 'react-on-screen';
 
 import "../styles/Banner.css";
+import "../styles/Effects.css";
+import { MagicCharacter } from "./effects/MagicCharacter";
+import { Petals } from "./effects/Petals";
 import codergirl from "../assets/img/programmer.png";
-import headerImg from "../assets/img/header-img.svg";
 import { aboutText } from "../assets/texts/About";
 import 'animate.css';
 
@@ -24,7 +25,7 @@ const TypedText = ({ text }) => {
 
   return (
     <span aria-hidden="true">
-      {text.slice(0, length)}
+      <span className="shimmer">{text.slice(0, length)}</span>
       <span className="typing-cursor" />
       <span className="typing-rest">{text.slice(length)}</span>
     </span>
@@ -34,6 +35,7 @@ const TypedText = ({ text }) => {
 export const Banner = () => {
   return (
     <section className="banner" id="home">
+      <Petals />
       <Container>
         <Row className="align-items-center">
           <Col xs={12} md={6} xl={7}>
@@ -56,7 +58,7 @@ export const Banner = () => {
             <TrackVisibility>
               {({ isVisible }) =>
                 <div className={isVisible ? "animate__animated animate__zoomIn" : ""}>
-                  <img className="banner-img" src={codergirl} alt="Header Img"/>
+                  <MagicCharacter src={codergirl} alt="Illustration of a developer working on a laptop" />
                 </div>}
             </TrackVisibility>
           </Col>
