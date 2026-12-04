@@ -49,9 +49,9 @@ export const frontend_projects = [
       link: `${github}/ai-security-log-analyzer`
     },
     {
-      title: "BugzApp",
-      summary: "Bug tracking REST API with user authentication and endpoints for reporting and managing bugs.",
-      description: "Node.js + Express + PostgreSQL + JWT",
+      title: "BugZapp",
+      summary: "Full-stack bug reporting and moderation platform with upvotes, comments, contributor reputation and an admin analytics dashboard.",
+      description: "React + Node.js + Express + PostgreSQL + JWT + Docker",
       icon: Bug,
       link: `${github}/bugzapp-full-project`
     },

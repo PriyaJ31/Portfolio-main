@@ -1,6 +1,7 @@
 import jmaLogo from "../img/companies/jma-wireless.svg";
 import syracuseLogo from "../img/syracuse-logo.png";
 import paytmLogo from "../img/companies/paytm-money.png";
+import itPlanetLogo from "../img/companies/it-planet.png";
 
 // Work experience, newest first.
 // logoBackground: dark colour for logos with white lettering.
@@ -30,5 +31,6 @@ export const experiences = [
     title: "Web Developer Intern, Full-Stack",
     company: "IT Planet Software Solutions",
     duration: "Mar 2021 - Jun 2021",
+    logo: itPlanetLogo,
   },
 ];
