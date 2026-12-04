@@ -1,0 +1,107 @@
+/* Shared layout for all sections below the hero */
+#experience,
+#skills,
+#education {
+  display: flow-root;
+  padding: 24px 0;
+  scroll-margin-top: 80px;
+}
+
+#experience > .container,
+#skills > .container,
+#education > .container,
+#projects > .container {
+  max-width: 100%;
+  padding: 0;
+}
+
+/* Bootstrap's row gutters would push these past the screen edge */
+#skills .row,
+#education .row,
+#projects .row {
+  margin: 0;
+}
+
+#skills .row > *,
+#education .row > *,
+#projects .row > * {
+  padding: 0;
+}
+
+/* The box that holds each section's content */
+#experience .experience-bx,
+#skills .skill-bx,
+#education .education-bx,
+#projects,
+#connect {
+  width: calc(100% - 24px);
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 56px 48px;
+  background: rgba(255, 255, 255, 0.7);
+  border-radius: 24px;
+}
+
+#projects,
+#connect {
+  margin: 24px auto;
+  scroll-margin-top: 104px;
+}
+
+/* Centred headings with a pastel underline */
+#experience h2,
+#skills h2,
+#projects h2,
+#education h2,
+#connect h2 {
+  text-align: center;
+  font-size: 34px;
+  font-weight: 600;
+  color: #4A4A4A;
+  margin: 0 0 14px;
+}
+
+#experience h2::after,
+#skills h2::after,
+#projects h2::after,
+#education h2::after,
+#connect h2::after {
+  content: "";
+  display: block;
+  width: 72px;
+  height: 4px;
+  margin: 12px auto 0;
+  border-radius: 4px;
+  background: linear-gradient(90deg, #f6adba, #E4C1F9);
+}
+
+/* Intro line under each heading */
+#experience .experience-intro,
+#skills .skill-bx > p,
+#projects h2 + p,
+#education .education-bx > p,
+#connect .contact-intro {
+  max-width: 720px;
+  margin: 0 auto 8px;
+  text-align: center;
+  font-size: 17px;
+  color: #666;
+}
+
+@media (max-width: 575px) {
+  #experience .experience-bx,
+  #skills .skill-bx,
+  #education .education-bx,
+  #projects,
+  #connect {
+    padding: 36px 14px;
+  }
+
+  #experience h2,
+  #skills h2,
+  #projects h2,
+  #education h2,
+  #connect h2 {
+    font-size: 28px;
+  }
+}

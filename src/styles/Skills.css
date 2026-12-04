@@ -1,10 +1,3 @@
-.skill {
-    padding: 40px 0; /* Adjusted padding to be uniform */
-    height: auto; /* Adjust height to fit the content */
-    position: relative;
-    scroll-margin-top: 160px;
-  }
-  
   .container {
     padding: 0 20px; /* Added padding for a cleaner container edge */
     margin: 0 auto; /* Ensures proper centering */
@@ -72,10 +65,6 @@
   }
 
   @media (max-width: 575px) {
-    .skill .skill-bx {
-      padding: 32px 16px;
-    }
-
     .skill-group {
       padding: 16px 12px;
     }

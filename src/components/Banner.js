@@ -42,7 +42,12 @@ export const Banner = () => {
               <div className={isVisible ? "animate__animated animate__fadeIn" : ""}>
                 <span className="tagline">Welcome to my Portfolio</span>
                 <h1 aria-label={greeting}><TypedText text={greeting} /></h1>
-                  <p>{aboutText}</p>
+                <p className="hero-role">Software Engineer</p>
+                <p>{aboutText}</p>
+                <div className="hero-actions">
+                  <a className="hero-btn primary" href="#projects">View Projects</a>
+                  <a className="hero-btn" href={`${process.env.PUBLIC_URL}/PriyankaJawalkar_Resume.pdf`} target="_blank" rel="noopener noreferrer">Resume</a>
+                </div>
 
               </div>}
             </TrackVisibility>

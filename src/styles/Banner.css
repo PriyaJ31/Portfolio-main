@@ -1,5 +1,5 @@
 .banner {
-    padding: 260px 0 100px 0;
+    padding: 160px 0 48px 0;
     background: transparent;
   }
   
@@ -110,5 +110,46 @@
   @keyframes blinkName {
     50% {
       border-color: transparent;
+    }
+  }
+
+  .banner .hero-role {
+    font-size: 24px;
+    font-weight: 600;
+    color: #AA367C;
+    margin-bottom: 12px;
+  }
+
+  .hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 28px;
+  }
+
+  .hero-btn {
+    padding: 12px 28px;
+    border-radius: 24px;
+    border: 2px solid #f6adba;
+    font-weight: 600;
+    color: #4A4A4A;
+    text-decoration: none;
+    transition: 0.3s ease-in-out;
+  }
+
+  .hero-btn.primary {
+    background: #f6adba;
+  }
+
+  .hero-btn:hover {
+    background: #E4C1F9;
+    border-color: #E4C1F9;
+    color: #4A4A4A;
+    transform: translateY(-2px);
+  }
+
+  @media (max-width: 767px) {
+    .banner {
+      padding-top: 130px;
     }
   }

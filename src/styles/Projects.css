@@ -1,9 +1,3 @@
-.project {
-    padding: 40px 0;
-    background-color: #FDF5F7;
-    position: relative;
-  }
-  
   .projects-scroll {
     display: flex;
     overflow-x: auto;
