@@ -12,7 +12,7 @@ export const Education = () => {
       university: "Syracuse University",
       degree: "Master of Science in Computer Science",
       gpa: "GPA: 3.6/4.0",
-      duration: "Expected Graduation: May 2025"
+      duration: "Graduated: May 2025"
     },
     {
       img: uni2,

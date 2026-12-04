@@ -99,5 +99,56 @@
     opacity: 1;
 
   }
-  
-  
+
+  /* Tighter spacing on mid-size screens so the full menu stays on one line */
+  @media (min-width: 992px) and (max-width: 1199px) {
+    nav.navbar .navbar-nav .nav-link.navbar-link {
+      margin: 0 2px;
+      padding-left: 6px;
+      padding-right: 6px;
+      font-size: 15px;
+    }
+
+    .social-icon {
+      margin-left: 8px;
+    }
+
+    .social-icon a {
+      width: 36px;
+      height: 36px;
+      margin: 0 4px;
+    }
+
+    .vvd {
+      margin-left: 8px;
+      padding: 10px 16px;
+      font-size: 15px;
+      white-space: nowrap;
+    }
+  }
+
+  @media (min-width: 768px) and (max-width: 991px) {
+    nav.navbar .navbar-nav .nav-link.navbar-link {
+      margin: 0;
+      padding-left: 5px;
+      padding-right: 5px;
+      font-size: 13px;
+    }
+
+    .social-icon {
+      margin-left: 4px;
+    }
+
+    .social-icon a {
+      width: 30px;
+      height: 30px;
+      margin: 0 2px;
+    }
+
+    .vvd {
+      margin-left: 4px;
+      padding: 8px 10px;
+      font-size: 12px;
+      white-space: nowrap;
+    }
+  }

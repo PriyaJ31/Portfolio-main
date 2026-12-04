@@ -13,18 +13,9 @@ export const NavBar = () => {
   const [scrolled, setScrolled] = useState(false);
 
   useEffect(() => {
-    const sectionIds = ['home', 'skills', 'projects', 'education', 'connect'];
     const onScroll = () => {
       setScrolled(window.scrollY > 50);
-
-      // The active section is the last one whose top has passed 40% of the screen
-      const current = sectionIds.filter((id) => {
-        const section = document.getElementById(id);
-        return section && section.getBoundingClientRect().top <= window.innerHeight * 0.4;
-      }).pop();
-      setActiveLink(current || 'home');
     };
-    onScroll();
     window.addEventListener("scroll", onScroll);
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
@@ -35,7 +26,7 @@ export const NavBar = () => {
 
   return (
     <Router>
-      <Navbar expand="lg" className={`custom-navbar ${scrolled ? "scrolled" : ""}`}>
+      <Navbar expand="md" className={`custom-navbar ${scrolled ? "scrolled" : ""}`}>
         <Container>
           <Navbar.Brand href="/">
             <img src={home} alt="Home" style={{ width: "45px", height: "45px" }} />
@@ -46,6 +37,7 @@ export const NavBar = () => {
           <Navbar.Collapse id="basic-navbar-nav">
             <Nav className="ms-auto">
               <Nav.Link href="#home" className={activeLink === 'home' ? 'active navbar-link' : 'navbar-link'} onClick={() => onUpdateActiveLink('home')}>Home</Nav.Link>
+              <Nav.Link href="#experience" className={activeLink === 'experience' ? 'active navbar-link' : 'navbar-link'} onClick={() => onUpdateActiveLink('experience')}>Experience</Nav.Link>
               <Nav.Link href="#skills" className={activeLink === 'skills' ? 'active navbar-link' : 'navbar-link'} onClick={() => onUpdateActiveLink('skills')}>Skills</Nav.Link>
               <Nav.Link href="#projects" className={activeLink === 'projects' ? 'active navbar-link' : 'navbar-link'} onClick={() => onUpdateActiveLink('projects')}>Projects</Nav.Link>
               <Nav.Link href="#education" className={activeLink === 'education' ? 'active navbar-link' : 'navbar-link'} onClick={() => onUpdateActiveLink('education')}>Education</Nav.Link>
@@ -54,7 +46,7 @@ export const NavBar = () => {
               <div className="social-icon">
                 <a href="https://www.linkedin.com/in/priyanka-jawalkar20/"><img src={navIcon1} alt="linkedin" /></a>
                 <a href="https://github.com/PriyaJ31"><img src={navIcon2} alt="github" /></a>
-                <a href="https://github.com/PriyaJ31/Resume/blob/main/PriyankaJawalkar.pdf"><img src={navIcon3} alt="resume"/></a>
+                <a href={`${process.env.PUBLIC_URL}/PriyankaJawalkar_Resume.pdf`} target="_blank" rel="noopener noreferrer"><img src={navIcon3} alt="resume"/></a>
               </div>
               <HashLink to='#connect'>
                 <button className="vvd pastel-button"><span>Let’s Connect</span></button>
