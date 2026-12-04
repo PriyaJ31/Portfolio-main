@@ -4,13 +4,14 @@ import home from '../assets/img/home.png';
 import '../styles/NavBar.css';
 import navIcon1 from '../assets/img/nav-icon1.webp';
 import navIcon2 from '../assets/img/nav-icon2.webp';
-import navIcon3 from '../assets/img/resume.webp';
+import { FileEarmarkPerson } from 'react-bootstrap-icons';
 import { HashLink } from 'react-router-hash-link';
 import { BrowserRouter as Router } from "react-router-dom";
 
 export const NavBar = () => {
   const [activeLink, setActiveLink] = useState('home');
   const [scrolled, setScrolled] = useState(false);
+  const [expanded, setExpanded] = useState(false);
 
   useEffect(() => {
     const onScroll = () => {
@@ -22,13 +23,14 @@ export const NavBar = () => {
 
   const onUpdateActiveLink = (value) => {
     setActiveLink(value);
+    setExpanded(false);
   };
 
   return (
     <Router>
-      <Navbar expand="md" className={`custom-navbar ${scrolled ? "scrolled" : ""}`}>
+      <Navbar expand="md" expanded={expanded} onToggle={setExpanded} className={`custom-navbar ${scrolled ? "scrolled" : ""} ${expanded ? "menu-open" : ""}`}>
         <Container>
-          <Navbar.Brand href="/">
+          <Navbar.Brand href="#home" onClick={() => onUpdateActiveLink('home')}>
             <img src={home} alt="Home" style={{ width: "45px", height: "45px" }} />
           </Navbar.Brand>
           <Navbar.Toggle aria-controls="basic-navbar-nav">
@@ -46,9 +48,11 @@ export const NavBar = () => {
               <div className="social-icon">
                 <a href="https://www.linkedin.com/in/priyanka-jawalkar20/"><img src={navIcon1} alt="linkedin" /></a>
                 <a href="https://github.com/PriyaJ31"><img src={navIcon2} alt="github" /></a>
-                <a href={`${process.env.PUBLIC_URL}/PriyankaJawalkar_Resume.pdf`} target="_blank" rel="noopener noreferrer"><img src={navIcon3} alt="resume"/></a>
               </div>
-              <HashLink to='#connect'>
+              <a className="resume-btn" href={`${process.env.PUBLIC_URL}/PriyankaJawalkar_Resume.pdf`} target="_blank" rel="noopener noreferrer">
+                <FileEarmarkPerson aria-hidden="true" /> Resume
+              </a>
+              <HashLink to='#connect' onClick={() => setExpanded(false)}>
                 <button className="vvd pastel-button"><span>Let’s Connect</span></button>
               </HashLink>
             </span>

@@ -10,7 +10,8 @@ body {
     #E4C1F9 100%
   );
   color: #4A4A4A;
-  font-family: 'Centra', sans-serif;
+  --bs-body-font-family: 'Poppins', sans-serif;
+  font-family: var(--bs-body-font-family);
   overflow-x: hidden;
 }
 
@@ -67,7 +68,7 @@ nav.navbar .navbar-nav a.nav-link.navbar-link.active {
 
 .footer {
   background: rgba(255, 255, 255, 0.4);
-  padding: 0 0 50px 0;
+  padding: 24px 0;
 }
 
 .footer p {

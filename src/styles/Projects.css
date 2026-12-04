@@ -47,14 +47,6 @@
     scroll-snap-align: start;
   }
   
-  .project-card img {
-    width: 80%;
-    height: 180px;
-    object-fit: contain;
-    border-radius: 16px;
-    margin-bottom: 15px;
-  }
-  
   .project-card h5 {
     font-size: 18px;
     color: #4A4A4A;
@@ -121,3 +113,161 @@
 .nav-pills .nav-link:hover {
   color: #4A4A4A;
 }
+
+  /* Tech list reads "A + B + C" on wider screens */
+  .project-tech span + span::before {
+    content: " + ";
+  }
+
+  .projects-dots,
+  .publication-cta {
+    display: none;
+  }
+
+  /* Phones */
+  @media (max-width: 575px) {
+    /* Three tabs in one rounded bar */
+    #projects .nav.nav-pills {
+      flex-wrap: nowrap;
+      gap: 4px;
+      margin-top: 14px;
+      padding: 5px;
+      background: #fff;
+      border-radius: 30px;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.06);
+    }
+
+    #projects .nav.nav-pills .nav-item {
+      flex: 1 1 auto;
+    }
+
+    #projects .nav.nav-pills .nav-link {
+      width: 100%;
+      padding: 9px 6px;
+      border-radius: 24px;
+      font-size: 13px;
+      font-weight: 600;
+      text-align: center;
+    }
+
+    #projects .nav-pills .nav-link.active {
+      background: linear-gradient(135deg, #f6adba, #E4C1F9) !important;
+    }
+
+    .tab-extra {
+      display: none;
+    }
+
+    /* One card in focus with the next one peeking in; reaches the box edges */
+    .projects-scroll {
+      gap: 14px;
+      margin: 0 -14px;
+      padding: 8px 9% 22px;
+      scroll-padding: 0;
+      scrollbar-width: none;
+    }
+
+    .projects-scroll::-webkit-scrollbar {
+      display: none;
+    }
+
+    .projects-scroll > .project-card,
+    .projects-scroll > .project-card-link {
+      width: 100%;
+      scroll-snap-align: center;
+    }
+
+    .project-card-link .project-card {
+      width: 100%;
+    }
+
+    .project-card {
+      padding: 12px 12px 18px;
+      background: #fff;
+      border: 1px solid #FFE1E6;
+      box-shadow: 0 10px 22px rgba(170, 54, 124, 0.1);
+    }
+
+    .project-card:hover {
+      transform: none;
+    }
+
+    .project-icon {
+      height: 110px;
+      font-size: 44px;
+    }
+
+    .project-card:nth-child(3n + 2) .project-icon {
+      background: linear-gradient(135deg, #E4C1F9, #C1F0F6);
+    }
+
+    .project-card:nth-child(3n) .project-icon {
+      background: linear-gradient(135deg, #C1F0F6, #FFD1BA);
+    }
+
+    .project-card h5 {
+      font-size: 17px;
+    }
+
+    .project-card .project-tech {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 6px;
+    }
+
+    .project-tech span {
+      padding: 3px 10px;
+      border-radius: 12px;
+      background: #FDF0F6;
+      font-size: 11px;
+      font-weight: 500;
+      color: #AA367C;
+    }
+
+    .project-tech span + span::before {
+      content: none;
+    }
+
+    .project-github {
+      width: 100%;
+      margin-top: auto;
+      padding-top: 16px;
+      text-decoration: none;
+    }
+
+    a.project-github,
+    .publication-cta {
+      display: block;
+      margin-top: auto;
+      padding: 10px;
+      border-radius: 22px;
+      background: #f6adba;
+      color: #4A4A4A;
+      text-align: center;
+    }
+
+    /* keeps a gap above the button when the card text fills the card */
+    .project-card .project-tech {
+      margin-bottom: 16px;
+    }
+
+    .projects-dots {
+      display: flex;
+      justify-content: center;
+      gap: 6px;
+    }
+
+    .projects-dots span {
+      width: 7px;
+      height: 7px;
+      border-radius: 4px;
+      background: #f6d3da;
+      transition: 0.25s ease-in-out;
+    }
+
+    .projects-dots span.active {
+      width: 20px;
+      background: #AA367C;
+    }
+  }

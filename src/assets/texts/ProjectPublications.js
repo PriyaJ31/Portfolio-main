@@ -1,19 +1,8 @@
-import smartSurveillance from "../img/smart-surve.jpg";
-import foodSurvey from "../img/food-survey.jpg";
-
-import Portfolio from "../img/project/portfolio.png";
-import AlgorithmVisualizer from "../img/project/algorithm visualizer.avif";
-import WeatherCheck from "../img/project/weatherApp.jpg";
-import Tetris from "../img/project/tetris.jpg";
-import EcommerceApp from "../img/project/ecomm.jpg";
-import TypingSpeedTest from "../img/project/type.jpg";
-
-import BankingSystem from "../img/project/banking.avif";
-import Todo from "../img/project/todo.avif";
-import Sudoku from "../img/project/sudolu.avif";
-import EcommerceWebsite from "../img/project/ecomm2.avif";
-
-import { HddStack, ShieldLock, Bug, Link45deg, Folder2Open } from "react-bootstrap-icons";
+import {
+  HddStack, ShieldLock, Bug, Link45deg, Folder2Open, CameraVideo, CupHot,
+  PersonWorkspace, BarChartLine, CloudSun, Grid3x3Gap, Keyboard, Cart3,
+  Bank, ListCheck, Grid3x3, Shop
+} from "react-bootstrap-icons";
 
 const github = "https://github.com/PriyaJ31";
 
@@ -24,24 +13,24 @@ export const publications = [
         summary: "Research paper on using face detection for surveillance in residential settings.",
         Publisher: "IEEE",
         link: "https://ieeexplore.ieee.org/document/9825346", 
-        imgUrl: smartSurveillance
+        icon: CameraVideo
     },
     { 
         title: "A Survey Paper on Food Sensor Technologies and their process",
         summary: "Survey of food sensor technologies and the processes behind them.",
         Publisher: "IEEE",
         link: "https://ieeexplore.ieee.org/document/9388523",
-        imgUrl: foodSurvey
+        icon: CupHot
     }  
 ];
 
 export const frontend_projects = [
-    { title: "Personal Portfolio Website", summary: "My personal website, presenting my experience, skills, projects and publications.", description: "React.js + HTML + CSS + Bootstrap + node", imgUrl: Portfolio, link: `${github}/Portfolio-main` },
-    { title: "Algorithm Visualizer", summary: "Shows how algorithms work through step-by-step visuals in the browser.", description: "React.js + JS + DSA", imgUrl: AlgorithmVisualizer },
-    { title: "Weather Check", summary: "Web app for looking up weather conditions.", description: "React.js + HTML + CSS", imgUrl: WeatherCheck },
-    { title: "Tetris Game", summary: "Browser version of the classic block-stacking puzzle game.", description: "HTML + CSS + JS", imgUrl: Tetris },
-    { title: "Typing Speed Test", summary: "Web app that measures how fast and accurately you type.", description: "React.JS + HTML + CSS + JS", imgUrl: TypingSpeedTest },
-    { title: "Ecommerce Website", summary: "Online store front end for browsing products and shopping.", description: "React.js + JS + HTML + CSS", imgUrl: EcommerceApp },
+    { title: "Personal Portfolio Website", summary: "My personal website, presenting my experience, skills, projects and publications.", description: "React.js + HTML + CSS + Bootstrap + node", icon: PersonWorkspace, link: `${github}/Portfolio-main` },
+    { title: "Algorithm Visualizer", summary: "Shows how algorithms work through step-by-step visuals in the browser.", description: "React.js + JS + DSA", icon: BarChartLine },
+    { title: "Weather Check", summary: "Web app for looking up weather conditions.", description: "React.js + HTML + CSS", icon: CloudSun },
+    { title: "Tetris Game", summary: "Browser version of the classic block-stacking puzzle game.", description: "HTML + CSS + JS", icon: Grid3x3Gap },
+    { title: "Typing Speed Test", summary: "Web app that measures how fast and accurately you type.", description: "React.JS + HTML + CSS + JS", icon: Keyboard },
+    { title: "Ecommerce Website", summary: "Online store front end for browsing products and shopping.", description: "React.js + JS + HTML + CSS", icon: Cart3 },
   ];
 
   export const backend_projects = [
@@ -80,8 +69,8 @@ export const frontend_projects = [
       icon: Folder2Open,
       link: `${github}/file-organizer-cli`
     },
-    { title: "Banking System", summary: "Backend application for managing bank accounts and transactions.", description: "Java + Spring boot +MySQL", imgUrl: BankingSystem },
-    { title: "To Do List", summary: "Task manager for adding, tracking and completing to-dos.", description: "Java + Spring boot + HTML", imgUrl: Todo },
-    { title: "Sudoku", summary: "Sudoku puzzle program written in C++.", description: "CPP", imgUrl: Sudoku },
-    { title: "Ecommerce website", summary: "Online store web application built with Django.", description: "Python + Django", imgUrl: EcommerceWebsite },
+    { title: "Banking System", summary: "Backend application for managing bank accounts and transactions.", description: "Java + Spring boot +MySQL", icon: Bank },
+    { title: "To Do List", summary: "Task manager for adding, tracking and completing to-dos.", description: "Java + Spring boot + HTML", icon: ListCheck },
+    { title: "Sudoku", summary: "Sudoku puzzle program written in C++.", description: "CPP", icon: Grid3x3 },
+    { title: "Ecommerce website", summary: "Online store web application built with Django.", description: "Python + Django", icon: Shop },
   ];

@@ -32,8 +32,7 @@
 #experience .experience-bx,
 #skills .skill-bx,
 #education .education-bx,
-#projects,
-#connect {
+#projects {
   width: calc(100% - 24px);
   max-width: 1100px;
   margin: 0 auto;
@@ -42,8 +41,7 @@
   border-radius: 24px;
 }
 
-#projects,
-#connect {
+#projects {
   margin: 24px auto;
   scroll-margin-top: 104px;
 }
@@ -92,8 +90,7 @@
   #experience .experience-bx,
   #skills .skill-bx,
   #education .education-bx,
-  #projects,
-  #connect {
+  #projects {
     padding: 36px 14px;
   }
 

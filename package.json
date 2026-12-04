@@ -4,6 +4,7 @@
   "private": true,
   "homepage": "https://PriyaJ31.github.io/Portfolio-main",
   "dependencies": {
+    "@fontsource/poppins": "^5.3.0",
     "@testing-library/dom": "^10.4.0",
     "@testing-library/jest-dom": "^6.6.3",
     "@testing-library/react": "^16.3.0",

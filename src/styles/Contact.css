@@ -1,51 +1,131 @@
-.contact-address {
+/* A compact card, narrower than the other sections */
+#connect {
+  position: relative;
+  overflow: hidden;
+  width: calc(100% - 24px);
+  max-width: 760px;
+  margin: 24px auto;
+  padding: 32px 24px 24px;
   text-align: center;
-  font-size: clamp(16px, 4.8vw, 22px);
-  font-weight: 600;
-  overflow-wrap: anywhere;
+  background: linear-gradient(135deg, #FFF0F3 0%, #FFFFFF 50%, #F4E8FD 100%);
+  border: 1px solid #fff;
+  border-radius: 28px;
+  box-shadow: 0 14px 34px rgba(170, 54, 124, 0.14);
+  scroll-margin-top: 104px;
 }
 
-.contact .contact-address {
-  color: #4A4A4A;
+/* Soft colour glows in two corners */
+#connect::before,
+#connect::after {
+  content: "";
+  position: absolute;
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+#connect::before {
+  top: -90px;
+  left: -60px;
+  background: radial-gradient(circle, rgba(255, 209, 186, 0.75), transparent 70%);
+}
+
+#connect::after {
+  right: -60px;
+  bottom: -90px;
+  background: radial-gradient(circle, rgba(193, 240, 246, 0.85), transparent 70%);
+}
+
+#connect > div {
+  position: relative;
+  z-index: 1;
+}
+
+#connect h2 {
+  font-size: 28px;
+}
+
+#connect .contact-intro {
+  font-size: 15px;
 }
 
 .contact-links {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 14px;
-  max-width: 680px;
-  margin: 28px auto 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 12px;
 }
 
 .contact-link {
-  display: flex;
-  flex-direction: column;
+  display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 8px;
-  padding: 18px 10px;
+  padding: 10px 20px;
   background: #fff;
   border: 1px solid #FFD1BA;
-  border-radius: 20px;
+  border-radius: 24px;
+  font-size: 14px;
   font-weight: 600;
   color: #4A4A4A;
   text-decoration: none;
-  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.05);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.05);
   transition: 0.3s ease-in-out;
 }
 
 .contact-link svg {
-  font-size: 26px;
+  font-size: 17px;
   color: #AA367C;
 }
 
-.contact-link:hover {
-  background: #FDF0F6;
-  color: #4A4A4A;
-  transform: translateY(-4px);
+/* Email is the main action */
+.contact-email {
+  max-width: 100%;
+  margin-top: 18px;
+  padding: 12px 24px;
+  background: linear-gradient(135deg, #f6adba, #E4C1F9);
+  border-color: transparent;
+  font-size: clamp(12px, 3.8vw, 15px);
+  overflow-wrap: anywhere;
 }
 
-@media (min-width: 576px) {
+.contact-link.contact-email svg {
+  flex-shrink: 0;
+  color: #4A4A4A;
+}
+
+.contact-link:hover {
+  color: #4A4A4A;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(170, 54, 124, 0.18);
+}
+
+@media (max-width: 575px) {
+  #connect {
+    padding: 28px 16px 20px;
+  }
+
+  #connect h2 {
+    font-size: 25px;
+  }
+
+  .contact-email {
+    padding: 12px 14px;
+  }
+
   .contact-links {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .contact-links .contact-link {
+    flex-direction: column;
+    gap: 5px;
+    padding: 10px 4px;
+    border-radius: 18px;
+    font-size: 13px;
   }
 }
