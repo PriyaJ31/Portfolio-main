@@ -21,12 +21,14 @@ const github = "https://github.com/PriyaJ31";
 export const publications = [
     { 
         title: "Smart Surveillance System Using Face Detection for Residentials",
+        summary: "Research paper on using face detection for surveillance in residential settings.",
         Publisher: "IEEE",
         link: "https://ieeexplore.ieee.org/document/9825346", 
         imgUrl: smartSurveillance
     },
     { 
         title: "A Survey Paper on Food Sensor Technologies and their process",
+        summary: "Survey of food sensor technologies and the processes behind them.",
         Publisher: "IEEE",
         link: "https://ieeexplore.ieee.org/document/9388523",
         imgUrl: foodSurvey
@@ -34,12 +36,12 @@ export const publications = [
 ];
 
 export const frontend_projects = [
-    { title: "Personal Portfolio Website", description: "React.js + HTML + CSS + Bootstrap + node", imgUrl: Portfolio, link: `${github}/Portfolio-main` },
-    { title: "Algorithm Visualizer", description: "React.js + JS + DSA", imgUrl: AlgorithmVisualizer },
-    { title: "Weather Check", description: "React.js + HTML + CSS", imgUrl: WeatherCheck },
-    { title: "Tetris Game", description: "HTML + CSS + JS", imgUrl: Tetris },
-    { title: "Typing Speed Test", description: "React.JS + HTML + CSS + JS", imgUrl: TypingSpeedTest },
-    { title: "Ecommerce Website", description: "React.js + JS + HTML + CSS", imgUrl: EcommerceApp },
+    { title: "Personal Portfolio Website", summary: "My personal website, presenting my experience, skills, projects and publications.", description: "React.js + HTML + CSS + Bootstrap + node", imgUrl: Portfolio, link: `${github}/Portfolio-main` },
+    { title: "Algorithm Visualizer", summary: "Shows how algorithms work through step-by-step visuals in the browser.", description: "React.js + JS + DSA", imgUrl: AlgorithmVisualizer },
+    { title: "Weather Check", summary: "Web app for looking up weather conditions.", description: "React.js + HTML + CSS", imgUrl: WeatherCheck },
+    { title: "Tetris Game", summary: "Browser version of the classic block-stacking puzzle game.", description: "HTML + CSS + JS", imgUrl: Tetris },
+    { title: "Typing Speed Test", summary: "Web app that measures how fast and accurately you type.", description: "React.JS + HTML + CSS + JS", imgUrl: TypingSpeedTest },
+    { title: "Ecommerce Website", summary: "Online store front end for browsing products and shopping.", description: "React.js + JS + HTML + CSS", imgUrl: EcommerceApp },
   ];
 
   export const backend_projects = [
@@ -78,8 +80,8 @@ export const frontend_projects = [
       icon: Folder2Open,
       link: `${github}/file-organizer-cli`
     },
-    { title: "Banking System", description: "Java + Spring boot +MySQL", imgUrl: BankingSystem },
-    { title: "To Do List", description: "Java + Spring boot + HTML", imgUrl: Todo },
-    { title: "Sudoku", description: "CPP", imgUrl: Sudoku },
-    { title: "Ecommerce website", description: "Python + Django", imgUrl: EcommerceWebsite },
+    { title: "Banking System", summary: "Backend application for managing bank accounts and transactions.", description: "Java + Spring boot +MySQL", imgUrl: BankingSystem },
+    { title: "To Do List", summary: "Task manager for adding, tracking and completing to-dos.", description: "Java + Spring boot + HTML", imgUrl: Todo },
+    { title: "Sudoku", summary: "Sudoku puzzle program written in C++.", description: "CPP", imgUrl: Sudoku },
+    { title: "Ecommerce website", summary: "Online store web application built with Django.", description: "Python + Django", imgUrl: EcommerceWebsite },
   ];

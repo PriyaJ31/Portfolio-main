@@ -4,7 +4,7 @@ import paytmLogo from "../img/companies/paytm-money.png";
 
 // Work experience, newest first.
 // logoBackground: dark colour for logos with white lettering.
-// initials: shown when there is no logo file.
+// Without a logo file, the company name is shown in its place.
 export const experiences = [
   {
     title: "Associate Application Architect",
@@ -30,6 +30,5 @@ export const experiences = [
     title: "Web Developer Intern, Full-Stack",
     company: "IT Planet Software Solutions",
     duration: "Mar 2021 - Jun 2021",
-    initials: "IT",
   },
 ];

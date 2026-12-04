@@ -8,9 +8,9 @@ import Typescript from "../img/skills/TS.webp";
 import Haskell from "../img/skills/haskell.webp";
 import HTML from "../img/skills/html.webp";
 import CSS from "../img/skills/css.webp";
-import MySQL from "../img/skills/MySQL.webp";
-import Microsoft from "../img/skills/microsoft.webp";
-import MongoDB from "../img/skills/mongodb.webp";
+import MySQL from "../img/skills/mysql.svg";
+import Microsoft from "../img/skills/sqlserver.svg";
+import MongoDB from "../img/skills/mongodb.svg";
 import Node from "../img/skills/nodejs.webp";
 import React from "../img/skills/React.webp";
 import Svelte from "../img/skills/svelte.webp";
@@ -22,36 +22,103 @@ import FastAPI from "../img/skills/Fastapi.webp";
 import RestAPI from "../img/skills/api.webp";
 import Jest from "../img/skills/jest.webp";
 import Postman from "../img/skills/postman.webp";
+// Icons from Devicon (https://devicon.dev, MIT licence)
+import PostgreSQL from "../img/skills/postgresql.svg";
+import Redis from "../img/skills/redis.svg";
+import Docker from "../img/skills/docker.svg";
+import Linux from "../img/skills/linux.svg";
+import Flask from "../img/skills/flask.svg";
+import SpringBoot from "../img/skills/spring.svg";
+import Cypress from "../img/skills/cypressio.svg";
+import Pytest from "../img/skills/pytest.svg";
+import NumPy from "../img/skills/numpy.svg";
+import Pandas from "../img/skills/pandas.svg";
+import ScikitLearn from "../img/skills/scikitlearn.svg";
 
-export const skills = [
-    // Programming
-    { skill_name: "Java", img: Java },
-    { skill_name: "Python", img: Python },
-    { skill_name: "C++", img: CPP },
-    { skill_name: "C", img: C },
-    { skill_name: "SQL", img: SQL },
-    { skill_name: "JavaScript", img: JavaScript },
-    { skill_name: "Typescript", img: Typescript },
-    { skill_name: "Haskell", img: Haskell },
-    { skill_name: "HTML", img: HTML },
-    { skill_name: "CSS", img: CSS },
-  
-    // Databases
-    { skill_name: "MySQL", img: MySQL },
-    { skill_name: "Microsoft SQL Server", img: Microsoft },
-    { skill_name: "MongoDB", img: MongoDB },
-  
-    // Tools & Frameworks
-    { skill_name: "Node.js", img: Node },
-    { skill_name: "React.js", img: React },
-    { skill_name: "Svelte", img: Svelte },
-    { skill_name: "Angular", img: Angular },
-    { skill_name: "Bootstrap", img: Bootstrap },
-    { skill_name: "Git", img: Git },
-    { skill_name: "AWS", img: AWS },
-    { skill_name: "FastAPI", img: FastAPI },
-    { skill_name: "RestAPI", img: RestAPI },
-    { skill_name: "Jest", img: Jest },
-    { skill_name: "Postman", img: Postman },
-  ];
-  
+// Skills grouped by category. Skills without an img are shown as text only.
+export const skillGroups = [
+  {
+    category: "Languages",
+    skills: [
+      { name: "Java", img: Java },
+      { name: "Python", img: Python },
+      { name: "JavaScript", img: JavaScript },
+      { name: "TypeScript", img: Typescript },
+      { name: "C++", img: CPP },
+      { name: "C", img: C },
+      { name: "SQL", img: SQL },
+      { name: "Haskell", img: Haskell },
+    ],
+  },
+  {
+    category: "Backend & Systems",
+    skills: [
+      { name: "Spring Boot", img: SpringBoot },
+      { name: "Node.js", img: Node },
+      { name: "FastAPI", img: FastAPI },
+      { name: "Flask", img: Flask },
+      { name: "REST APIs", img: RestAPI },
+      { name: "JWT" },
+      { name: "RBAC" },
+      { name: "System Design" },
+      { name: "Distributed Systems" },
+    ],
+  },
+  {
+    category: "Data & Cloud",
+    skills: [
+      { name: "PostgreSQL", img: PostgreSQL },
+      { name: "MySQL", img: MySQL },
+      { name: "Microsoft SQL Server", img: Microsoft },
+      { name: "MongoDB", img: MongoDB },
+      { name: "Redis", img: Redis },
+      { name: "Docker", img: Docker },
+      { name: "AWS", img: AWS },
+      { name: "Linux", img: Linux },
+      { name: "Git", img: Git },
+      { name: "CI/CD" },
+    ],
+  },
+  {
+    category: "Frontend",
+    skills: [
+      { name: "React", img: React },
+      { name: "Svelte", img: Svelte },
+      { name: "Angular", img: Angular },
+      { name: "HTML", img: HTML },
+      { name: "CSS", img: CSS },
+      { name: "Bootstrap", img: Bootstrap },
+    ],
+  },
+  {
+    category: "AI / ML",
+    skills: [
+      { name: "LLMs" },
+      { name: "Prompt Engineering" },
+      { name: "Ollama" },
+      { name: "scikit-learn", img: ScikitLearn },
+      { name: "NumPy", img: NumPy },
+      { name: "Pandas", img: Pandas },
+      { name: "NLP" },
+    ],
+  },
+  {
+    category: "Testing",
+    skills: [
+      { name: "Jest", img: Jest },
+      { name: "Cypress", img: Cypress },
+      { name: "Pytest", img: Pytest },
+      { name: "Postman", img: Postman },
+      { name: "Unit Testing" },
+      { name: "Integration Testing" },
+    ],
+  },
+  {
+    category: "AI-Assisted Development",
+    skills: [
+      { name: "GitHub Copilot" },
+      { name: "ChatGPT" },
+      { name: "Claude" },
+    ],
+  },
+];

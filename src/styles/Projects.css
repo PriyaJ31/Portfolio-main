@@ -11,14 +11,30 @@
     padding: 30px 0;
     scroll-snap-type: x mandatory;
   }
-  
+
+  /* Centres the cards when they fit; a longer row still scrolls from the start */
+  .projects-scroll > :first-child {
+    margin-left: auto;
+  }
+
+  .projects-scroll > :last-child {
+    margin-right: auto;
+  }
+
   .projects-scroll::-webkit-scrollbar {
     height: 6px;
   }
-  
+
   .projects-scroll::-webkit-scrollbar-thumb {
     background: #FFD1BA;
     border-radius: 10px;
+  }
+
+  .project-card-link {
+    display: flex;
+    flex: 0 0 auto;
+    max-width: 100%;
+    scroll-snap-align: start;
   }
   
   .project-card {

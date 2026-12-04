@@ -76,6 +76,7 @@ export const Projects = () => {
                             <div className="project-card">
                               <img src={project.imgUrl} alt={project.title} />
                               <h5>{project.title}</h5>
+                              <p className="project-summary">{project.summary}</p>
                               <p>{project.Publisher}</p>
                             </div>
                           </a>

@@ -16,13 +16,13 @@ export const Experience = () => {
                   <div className="experience-logo" style={{ background: job.logoBackground }}>
                     {job.logo
                       ? <img src={job.logo} alt={`${job.company} logo`} />
-                      : <span aria-hidden="true">{job.initials}</span>}
+                      : <span aria-hidden="true">{job.company}</span>}
                   </div>
-                  <div>
-                    <span className="experience-duration">{job.duration}</span>
+                  <div className="experience-info">
                     <h5>{job.title}</h5>
                     <p className="experience-company">{job.company}</p>
                   </div>
+                  <span className="experience-duration">{job.duration}</span>
                 </div>
               </li>
             ))}

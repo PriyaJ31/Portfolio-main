@@ -10,46 +10,77 @@
     margin: 0 auto; /* Ensures proper centering */
   }
   
-  /* Skill Item CSS */
-  .skill-item {
+  /* Skills grouped by category */
+  .skill-grid {
     display: flex;
-    flex-direction: column;
-    align-items: center;
+    flex-wrap: wrap;
     justify-content: center;
+    gap: 20px;
+    margin-top: 24px;
+  }
+
+  .skill-group {
+    flex: 1 1 400px;
+    max-width: 100%;
     background: rgba(255, 255, 255, 0.75);
     border-radius: 24px;
-    padding: 24px 16px;
+    padding: 20px;
     text-align: center;
     box-shadow: 0 8px 18px rgba(0, 0, 0, 0.06);
-    transition: transform 0.3s ease-in-out;
-    flex: 0 0 auto;
-    margin: 15px; /* Removed excessive margin between items */
   }
-  
-  .skill-item img {
-    width: 80px;
-    margin-bottom: 15px;
-  }
-  
-  .skill-text {
+
+  .skill-group h5 {
     font-size: 18px;
-    color: #4A4A4A;
     font-weight: 600;
+    color: #AA367C;
+    margin-bottom: 16px;
+  }
+
+  .skill-group ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    list-style: none;
     margin: 0;
-    text-align: center;
+    padding: 0;
   }
-  
-  .skill-item:hover {
-    transform: translateY(-5px);
+
+  .skill-chip {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 42px;
+    padding: 7px 14px;
+    background: #fff;
+    border: 1px solid #FFD1BA;
+    border-radius: 21px;
+    font-size: 15px;
+    font-weight: 500;
+    color: #4A4A4A;
+    transition: transform 0.3s ease-in-out;
   }
-  
-  /* To make carousel responsive and adjust layout */
-  @media (max-width: 1024px) {
-    .skill-item {
-      margin: 10px; /* Adjust margin for smaller screens */
+
+  .skill-chip img {
+    width: 26px;
+    height: 26px;
+    object-fit: contain;
+  }
+
+  .skill-chip:hover {
+    transform: translateY(-3px);
+  }
+
+  @media (max-width: 575px) {
+    .skill .skill-bx {
+      padding: 32px 16px;
+    }
+
+    .skill-group {
+      padding: 16px 12px;
     }
   }
-  
+
   @media (max-width: 768px) {
     .container {
       padding: 0 15px; /* Adjust container padding for mobile screens */
