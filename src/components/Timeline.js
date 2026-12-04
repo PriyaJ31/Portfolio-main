@@ -13,7 +13,7 @@ const useScrollGlow = (listRef) => {
     const list = listRef.current;
     const update = () => {
       const box = list.getBoundingClientRect();
-      const dotOffset = parseFloat(getComputedStyle(list).getPropertyValue("--dot"));
+      const dotOffset = parseFloat(getComputedStyle(list).getPropertyValue("--dot")) || 0;
       const dots = [...list.children].map((item) => item.getBoundingClientRect().top - box.top + dotOffset);
       const mark = prefersReducedMotion() ? Infinity : window.innerHeight * SPARK_POSITION - box.top;
       const first = dots[0];
