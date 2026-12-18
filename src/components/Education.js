@@ -15,7 +15,7 @@ const education = [
     logo: mitLogo,
     title: "Bachelor of Technology in Computer Science and Engineering",
     subtitle: "MIT World Peace University",
-    note: "CGPA: 9.75/10",
+    note: "GPA: 4.0/4.0",
     date: "Graduated June 2022",
   },
 ];

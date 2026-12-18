@@ -1,7 +1,7 @@
 import {
   HddStack, ShieldLock, Bug, Link45deg, Folder2Open, CameraVideo, CupHot,
   PersonWorkspace, BarChartLine, CloudSun, Grid3x3Gap, Keyboard, Cart3,
-  Bank, ListCheck, Grid3x3, Shop
+  Bank, ListCheck, Grid3x3, Shop, TicketPerforated
 } from "react-bootstrap-icons";
 
 const github = "https://github.com/PriyaJ31";
@@ -34,6 +34,13 @@ export const frontend_projects = [
   ];
 
   export const backend_projects = [
+    {
+      title: "TicketRush Booking Platform",
+      summary: "Full-stack ticket booking platform that recorded zero double bookings in a load test of 5,000 simulated users competing for 500 seats, using atomic Redis holds, optimistic locking and idempotent payments.",
+      description: "Java 21 + Spring Boot + PostgreSQL + Redis + React + TypeScript",
+      icon: TicketPerforated,
+      link: `${github}/ticketrush`
+    },
     {
       title: "Distributed Job Processing System",
       summary: "Asynchronous job processing backend with a Redis task queue, a separate worker service, retries, cancellation, and job status tracking.",

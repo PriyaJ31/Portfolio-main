@@ -14,10 +14,8 @@ import MongoDB from "../img/skills/mongodb.svg";
 import Node from "../img/skills/nodejs.webp";
 import React from "../img/skills/React.webp";
 import Svelte from "../img/skills/svelte.webp";
-import Angular from "../img/skills/angular.webp";
 import Bootstrap from "../img/skills/bootstrap.webp";
 import Git from "../img/skills/github.webp";
-import AWS from "../img/skills/aws.webp";
 import FastAPI from "../img/skills/Fastapi.webp";
 import RestAPI from "../img/skills/api.webp";
 import Jest from "../img/skills/jest.webp";
@@ -34,6 +32,11 @@ import Pytest from "../img/skills/pytest.svg";
 import NumPy from "../img/skills/numpy.svg";
 import Pandas from "../img/skills/pandas.svg";
 import ScikitLearn from "../img/skills/scikitlearn.svg";
+import Express from "../img/skills/express.svg";
+import Tailwind from "../img/skills/tailwindcss.svg";
+import GitHubActions from "../img/skills/githubactions.svg";
+import Prometheus from "../img/skills/prometheus.svg";
+import Grafana from "../img/skills/grafana.svg";
 
 // Skills grouped by category. Skills without an img are shown as text only.
 export const skillGroups = [
@@ -55,9 +58,11 @@ export const skillGroups = [
     skills: [
       { name: "Spring Boot", img: SpringBoot },
       { name: "Node.js", img: Node },
+      { name: "Express", img: Express },
       { name: "FastAPI", img: FastAPI },
       { name: "Flask", img: Flask },
       { name: "REST APIs", img: RestAPI },
+      { name: "WebSocket" },
       { name: "JWT" },
       { name: "RBAC" },
       { name: "System Design" },
@@ -73,10 +78,11 @@ export const skillGroups = [
       { name: "MongoDB", img: MongoDB },
       { name: "Redis", img: Redis },
       { name: "Docker", img: Docker },
-      { name: "AWS", img: AWS },
+      { name: "GitHub Actions", img: GitHubActions },
+      { name: "Prometheus", img: Prometheus },
+      { name: "Grafana", img: Grafana },
       { name: "Linux", img: Linux },
       { name: "Git", img: Git },
-      { name: "CI/CD" },
     ],
   },
   {
@@ -84,7 +90,7 @@ export const skillGroups = [
     skills: [
       { name: "React", img: React },
       { name: "Svelte", img: Svelte },
-      { name: "Angular", img: Angular },
+      { name: "Tailwind CSS", img: Tailwind },
       { name: "HTML", img: HTML },
       { name: "CSS", img: CSS },
       { name: "Bootstrap", img: Bootstrap },
@@ -108,17 +114,20 @@ export const skillGroups = [
       { name: "Jest", img: Jest },
       { name: "Cypress", img: Cypress },
       { name: "Pytest", img: Pytest },
+      { name: "JUnit 5" },
+      { name: "Testcontainers" },
+      { name: "k6" },
       { name: "Postman", img: Postman },
       { name: "Unit Testing" },
       { name: "Integration Testing" },
     ],
   },
   {
-    category: "AI-Assisted Development",
+    category: "Enterprise Tools",
     skills: [
-      { name: "GitHub Copilot" },
-      { name: "ChatGPT" },
-      { name: "Claude" },
+      { name: "Microsoft Entra ID" },
+      { name: "SharePoint" },
+      { name: "SAP S/4HANA (EWM, MM)" },
     ],
   },
 ];
